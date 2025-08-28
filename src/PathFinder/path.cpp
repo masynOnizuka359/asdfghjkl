@@ -1,5 +1,5 @@
 #include "robot/path.hpp"
-#include "globals.h"
+#include "Globals.h"
 #include "Util/Helpers.h"
 #include "Constants.h"
 #include <cmath>

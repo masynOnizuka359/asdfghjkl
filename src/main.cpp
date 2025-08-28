@@ -1,6 +1,5 @@
 #include "main.h"
 #include "robot/path.hpp"
-#include <path.hpp>
 #include "robot/pose.hpp"
 #include "robot/drivetrain.h"
 #include "globals.h"

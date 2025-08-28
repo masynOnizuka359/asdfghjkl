@@ -46,7 +46,6 @@ void Drivetrain::run(std::string driveMode) {
         setDriveSpeed(leftY, rightY);
     } else {
         // Invalid drive mode, stop the robot
-        setDriveSpeed(0, 0);
     }
 
     // Delay to allow for smoother operation

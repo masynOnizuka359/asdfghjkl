@@ -16,12 +16,12 @@
 
         class kDrive {
             public:
-                static constexpr int FR_PORT = 1;
-                static constexpr int FL_PORT = 2;
-                static constexpr int BL_PORT = 3;
-                static constexpr int BR_PORT = 4;
-                static constexpr int TL_PORT = 5;
-                static constexpr int TR_PORT = 6;
+                static constexpr int FR_PORT = 1; //8
+                static constexpr int FL_PORT = 2; //20
+                static constexpr int BL_PORT = 3; //14
+                static constexpr int BR_PORT = 4; //7
+                static constexpr int TL_PORT = 5; //15
+                static constexpr int TR_PORT = 6; //5
 
                 static constexpr double DRIVE_WIDTH = 12.0;
                 static constexpr double DRIVE_LENGTH = 12.0;

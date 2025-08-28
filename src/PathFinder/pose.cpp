@@ -9,9 +9,11 @@ using namespace Robot::Globals;
 
 using namespace PathFinder;
 
+// Replace with the correct type for your drive motors or encoders
+// Example: Motor drive_left; Motor drive_right;
 Pose::Pose(float x, float y, float theta) : x(x), y(y), theta(theta) {}
 
-Pose Pose::getCurrentPose() {
+Pose Pose::getCurrentPose() {   
     static float x = 0.0;
     static float y = 0.0;
     static float theta = 0.0;
